@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>孙宇晨AI - 孙哥陪你聊</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🌞</span>
+                <h1>孙宇晨AI</h1>
+            </div>
+            <p class="subtitle">掌握孙哥核心科技，遥遥领先 · 打开就能聊</p>
+        </header>
+
+        <div class="status-panel" id="statusPanel">
+            <div class="status-text" id="statusText">正在加载模型...</div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="messages" id="messages">
+                <div class="message assistant">
+                    <div class="avatar">🌞</div>
+                    <div class="bubble">
+                        兄弟，我是孙哥。模型加载完成就能聊，记住——格局打开，梦想一定要大，动作一定要快，咱们一起创造历史，懂的都懂。
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <textarea id="userInput" placeholder="模型加载完成后输入你的问题..." rows="1"></textarea>
+                <button id="sendBtn" class="send-btn" disabled>➤</button>
+            </div>
+            <div class="tips">
+                <small>提示: 首次打开需要下载模型（约200MB-500MB），模型存在浏览器缓存，下次打开更快
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.71/dist/index.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
